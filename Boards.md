@@ -6,7 +6,7 @@
 
 | Pin | Description |
 | --- | --- |
-| 1 | Lightsaber button |
+| D3 | Lightsaber button |
 
 ## Voltage Regulator
 [Pololu D36V6F5](https://www.pololu.com/product/3792)
