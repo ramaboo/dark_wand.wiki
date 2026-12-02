@@ -5,7 +5,6 @@
 ### Pins
 
 |Pin|Description|
----
 |1|Lightsaber button|
 
 ## Voltage Regulator
