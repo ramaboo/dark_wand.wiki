@@ -23,3 +23,5 @@
 | GND | Ground |
 | | |
 | S | Signal |
+
+[AM32 Configurator](https://am32.ca/configurator)
