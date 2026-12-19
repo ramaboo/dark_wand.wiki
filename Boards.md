@@ -13,3 +13,13 @@
 
 ## ESC
 [Holybro Tekko32 F4 45A ESC (AM32)](https://holybro.com/products/tekko32-f4-45a-esc)
+
+## Programer
+
+[SEQURE ESC-Link](https://www.amazon.com/dp/B0DKSJFMR6)
+
+| Pin | Description |
+| --- | --- |
+| GND | Ground |
+| | |
+| S | Signal |
